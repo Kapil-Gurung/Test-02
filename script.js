@@ -821,3 +821,91 @@
     }); // End DOMContentLoaded
 
 })(); // End IIFE
+/* ---------- Swarm Rebuild Cursor Effect ---------- */
+(function initSwarmRebuild() {
+  // Only enable on desktop with fine pointer
+  var hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  
+  if (!hasFinePointer || prefersReducedMotion) return;
+  
+  var swarm = document.getElementById('swarmRebuild');
+  if (!swarm) return;
+  
+  var agents = swarm.querySelectorAll('.swarm-agent');
+  var agentCount = agents.length; // Exactly 10
+  
+  // Physics state for each agent
+  var particles = [];
+  for (var i = 0; i < agentCount; i++) {
+    particles.push({
+      x: window.innerWidth / 2,
+      y: window.innerHeight / 2,
+      vx: 0,
+      vy: 0,
+      // Target offset: arranged in a circle around the center
+      angle: (i / agentCount) * Math.PI * 2,
+      radius: i === 0 ? 0 : 14 // Center dot has 0 radius, others form a ring
+    });
+  }
+  
+  var mouseX = window.innerWidth / 2;
+  var mouseY = window.innerHeight / 2;
+  var prevMouseX = mouseX;
+  var prevMouseY = mouseY;
+  var mouseVelocity = 0;
+  
+  // Track mouse position
+  document.addEventListener('mousemove', function(e) {
+    prevMouseX = mouseX;
+    prevMouseY = mouseY;
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+    
+    // Calculate velocity for scatter effect
+    var dx = mouseX - prevMouseX;
+    var dy = mouseY - prevMouseY;
+    mouseVelocity = Math.sqrt(dx * dx + dy * dy);
+  });
+  
+  // Animation loop
+  function animate() {
+    // Decay velocity when mouse stops (creates the "rebuild" snap-back)
+    mouseVelocity *= 0.85; 
+    
+    for (var i = 0; i < agentCount; i++) {
+      var p = particles[i];
+      var el = agents[i];
+      
+      // 1. Calculate where this agent WANTS to be (the "rebuilt" shape)
+      var targetX = mouseX + Math.cos(p.angle) * p.radius;
+      var targetY = mouseY + Math.sin(p.angle) * p.radius;
+      
+      // 2. Add scatter force based on mouse movement direction and speed
+      // When you move fast, they get pushed away from the target
+      var scatterForce = mouseVelocity * 1.5;
+      var scatterX = (mouseX - prevMouseX) * scatterForce * 0.1;
+      var scatterY = (mouseY - prevMouseY) * scatterForce * 0.1;
+      
+      // 3. Spring physics: pull towards target + scatter
+      var springStrength = 0.15; // How fast they rebuild (higher = snappier)
+      var friction = 0.75;       // How much they glide (lower = more slide)
+      
+      var ax = (targetX + scatterX - p.x) * springStrength;
+      var ay = (targetY + scatterY - p.y) * springStrength;
+      
+      p.vx = (p.vx + ax) * friction;
+      p.vy = (p.vy + ay) * friction;
+      
+      p.x += p.vx;
+      p.y += p.vy;
+      
+      // 4. Apply to DOM
+      el.style.transform = 'translate(' + p.x + 'px, ' + p.y + 'px) translate(-50%, -50%)';
+    }
+    
+    requestAnimationFrame(animate);
+  }
+  
+  animate();
+})();
