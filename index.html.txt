@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hill Point Secondary School - A premier educational institution in Matepani, Pokhara, Nepal. Nurturing minds, shaping futures for 46+ years.">
+    <title>Hill Point Secondary School | Matepani, Pokhara, Nepal</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div class="cursor-spotlight"></div>
+
+    <!-- Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-info">
+                <span><i class="fas fa-map-marker-alt"></i> Matepani-12, Pokhara, Nepal</span>
+                <span><i class="fas fa-phone"></i> 061-526105 / 061-527938 / 061-530595</span>
+                <span><i class="fas fa-envelope"></i> info@hillpoint.edu.np</span>
+            </div>
+            <div class="top-social">
+                <a href="https://www.facebook.com/HILLPOINT/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/hillpointschool/?hl=en" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@hillpointschool" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/channel/UCitA-devYHJOHO7y7LthfGQ" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <img src="logo.png" alt="Hill Point Logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-graduation-cap\'></i>';">
+                </div>
+                <div class="logo-text">
+                    <h1>Hill Point</h1>
+                    <p>Secondary School</p>
+                </div>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#academics" class="nav-link">Academics</a></li>
+                    <li><a href="#admissions" class="nav-link">Admissions</a></li>
+                    <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-gradient-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-tag">Welcome to Hill Point Secondary School</span>
+            <h2 class="hero-title">
+                <span class="title-line">Nurturing Minds,</span>
+                <span class="title-line"><span class="highlight typewriter" data-text="Shaping Futures"></span></span>
+            </h2>
+            <p class="hero-subtitle">A premier educational institution in the heart of Pokhara, committed to academic excellence, character building, and holistic development of every student.</p>
+            <div class="hero-buttons">
+                <a href="#admissions" class="btn btn-primary magnetic-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+                <a href="#about" class="btn btn-outline magnetic-btn">Discover More</a>
+            </div>
+        </div>
+        <a href="#about" class="hero-scroll">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item tilt-card">
+                <i class="fas fa-user-graduate"></i>
+                <h3 class="stat-number" data-target="1500">0</h3>
+                <p>Students Enrolled</p>
+            </div>
+            <div class="stat-item tilt-card">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <h3 class="stat-number" data-target="85">0</h3>
+                <p>Qualified Teachers</p>
+            </div>
+            <div class="stat-item tilt-card">
+                <i class="fas fa-trophy"></i>
+                <h3 class="stat-number" data-target="46">0</h3>
+                <p>Years of Excellence</p>
+            </div>
+            <div class="stat-item tilt-card">
+                <i class="fas fa-award"></i>
+                <h3 class="stat-number" data-target="98">0</h3>
+                <p>Pass Rate (%)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <div class="about-header">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">A Legacy of <span class="highlight">Quality Education</span></h2>
+                    <div class="about-badge-standalone tilt-card">
+                        <div class="badge-number">46+</div>
+                        <div class="badge-text">Years of<br>Excellence</div>
+                    </div>
+                </div>
+                
+                <div class="about-text-wrapper">
+                    <p class="about-text">Under the visionary leadership of Principal <strong>Dibakar Joishi</strong>, Hill Point Secondary School has been a beacon of educational excellence for over four decades in the scenic surroundings of Matepani, Pokhara. With 46+ years of dedicated service to education, Principal Joishi has shaped countless young minds and built an institution that stands for academic rigor and character development.</p>
+                    <p class="about-text">Our dedicated faculty, modern facilities, and student-centered approach create an environment where every child can discover their potential and grow into responsible, confident individuals ready to face the challenges of tomorrow.</p>
+                </div>
+                
+                <div class="about-features">
+                    <div class="feature tilt-card">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Experienced Leadership</h4>
+                            <p>46+ years of educational excellence under Principal Joishi</p>
+                        </div>
+                    </div>
+                    <div class="feature tilt-card">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Modern Curriculum</h4>
+                            <p>Aligned with national and global standards</p>
+                        </div>
+                    </div>
+                    <div class="feature tilt-card">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Holistic Development</h4>
+                            <p>Focus on academics, sports, and arts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="vm-section">
+        <div class="container vm-grid">
+            <div class="vm-card tilt-card">
+                <div class="vm-icon"><i class="fas fa-eye"></i></div>
+                <h3>Our Vision</h3>
+                <p>To be the leading educational institution in Nepal that produces globally competent, morally upright, and socially responsible citizens who contribute positively to society.</p>
+            </div>
+            <div class="vm-card tilt-card">
+                <div class="vm-icon"><i class="fas fa-bullseye"></i></div>
+                <h3>Our Mission</h3>
+                <p>To provide quality education in a nurturing environment, fostering critical thinking, creativity, and ethical values while preparing students for higher education and life's challenges.</p>
+            </div>
+            <div class="vm-card tilt-card">
+                <div class="vm-icon"><i class="fas fa-heart"></i></div>
+                <h3>Our Values</h3>
+                <p>Excellence, Integrity, Respect, Innovation, and Compassion form the cornerstone of everything we do at Hill Point Secondary School.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section class="academics" id="academics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Academics</span>
+                <h2 class="section-title">Our <span class="highlight">Academic Programs</span></h2>
+                <p class="section-subtitle">Comprehensive education from early years to secondary level</p>
+            </div>
+            
+            <div class="academics-grid">
+                <div class="academic-card tilt-card">
+                    <div class="academic-icon"><i class="fas fa-baby"></i></div>
+                    <h3>Early Childhood</h3>
+                    <p class="academic-level">Nursery - KG</p>
+                    <p>A play-based learning environment that nurtures curiosity, creativity, and foundational skills.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Activity-based learning</li>
+                        <li><i class="fas fa-check"></i> Safe & caring environment</li>
+                        <li><i class="fas fa-check"></i> Trained early years teachers</li>
+                    </ul>
+                </div>
+                
+                <div class="academic-card featured tilt-card">
+                    <div class="academic-icon"><i class="fas fa-book-reader"></i></div>
+                    <h3>Basic Level</h3>
+                    <p class="academic-level">Grade 1 - 8</p>
+                    <p>A strong academic foundation with emphasis on core subjects, languages, and sciences.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Strong curriculum base</li>
+                        <li><i class="fas fa-check"></i> Interactive classrooms</li>
+                        <li><i class="fas fa-check"></i> Regular assessments</li>
+                    </ul>
+                </div>
+                
+                <div class="academic-card tilt-card">
+                    <div class="academic-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Secondary Level</h3>
+                    <p class="academic-level">Grade 9 - 10 (SEE)</p>
+                    <p>Intensive preparation for the Secondary Education Examination with expert guidance.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> SEE focused preparation</li>
+                        <li><i class="fas fa-check"></i> Science & Management streams</li>
+                        <li><i class="fas fa-check"></i> Extra coaching classes</li>
+                    </ul>
+                </div>
+                
+                <div class="academic-card tilt-card">
+                    <div class="academic-icon"><i class="fas fa-university"></i></div>
+                    <h3>Higher Secondary</h3>
+                    <p class="academic-level">Grade 11 - 12</p>
+                    <p>Advanced studies preparing students for university and professional careers.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Science, Management, Education</li>
+                        <li><i class="fas fa-check"></i> Career counseling</li>
+                        <li><i class="fas fa-check"></i> University preparation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section class="admissions" id="admissions">
+        <div class="container admissions-container">
+            <div class="admissions-content">
+                <span class="section-tag">Admissions 2026</span>
+                <h2 class="section-title">Join the <span class="highlight">Hill Point Family</span></h2>
+                <p>We are now accepting applications. Join a community where every student is valued, challenged, and inspired.</p>
+                
+                <div class="admission-steps">
+                    <div class="step tilt-card">
+                        <div class="step-number">01</div>
+                        <h4>Submit Application</h4>
+                        <p>Fill out the application form with required documents.</p>
+                    </div>
+                    <div class="step tilt-card">
+                        <div class="step-number">02</div>
+                        <h4>Entrance Assessment</h4>
+                        <p>Appear for the grade-level entrance examination.</p>
+                    </div>
+                    <div class="step tilt-card">
+                        <div class="step-number">03</div>
+                        <h4>Interview</h4>
+                        <p>Attend an interview with student and parents.</p>
+                    </div>
+                    <div class="step tilt-card">
+                        <div class="step-number">04</div>
+                        <h4>Enrollment</h4>
+                        <p>Complete formalities and join our school family.</p>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="btn btn-primary magnetic-btn">Download Form <i class="fas fa-download"></i></a>
+            </div>
+            
+            <div class="admissions-form glassmorphism">
+                <h3>Quick Inquiry</h3>
+                <form id="admissionForm">
+                    <div class="form-group">
+                        <input type="text" name="studentName" placeholder="Student's Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Parent's Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Contact Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="grade" required>
+                            <option value="">Applying for Grade</option>
+                            <option value="nursery">Nursery</option>
+                            <option value="kg">KG</option>
+                            <option value="1-5">Grade 1-5</option>
+                            <option value="6-8">Grade 6-8</option>
+                            <option value="9-10">Grade 9-10</option>
+                            <option value="11-12">Grade 11-12</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full magnetic-btn">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities" id="facilities">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Facilities</span>
+                <h2 class="section-title">World-Class <span class="highlight">Facilities</span></h2>
+                <p class="section-subtitle">Everything your child needs for a complete learning experience</p>
+            </div>
+            
+            <div class="facilities-grid">
+                <div class="facility-card tilt-card">
+                    <div class="facility-icon"><i class="fas fa-microscope"></i></div>
+                    <h3>Science Labs</h3>
+                    <p>Fully equipped Physics, Chemistry, and Biology laboratories.</p>
+                </div>
+                <div class="facility-card tilt-card">
+                    <div class="facility-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Computer Lab</h3>
+                    <p>Modern labs with high-speed internet and latest software.</p>
+                </div>
+                <div class="facility-card tilt-card">
+                    <div class="facility-icon"><i class="fas fa-book"></i></div>
+                    <h3>Library</h3>
+                    <p>Extensive collection of books and digital resources.</p>
+                </div>
+                <div class="facility-card tilt-card">
+                    <div class="facility-icon"><i class="fas fa-futbol"></i></div>
+                    <h3>Sports Complex</h3>
+                    <p>Spacious playgrounds and indoor facilities.</p>
+                </div>
+                <div class="facility-card tilt-card">
+                    <div class="facility-icon"><i class="fas fa-bus"></i></div>
+                    <h3>Transportation</h3>
+                    <p>Safe school bus service covering all major areas.</p>
+                </div>
+                <div class="facility-card tilt-card">
+                    <div class="facility-icon"><i class="fas fa-first-aid"></i></div>
+                    <h3>Medical Room</h3>
+                    <p>On-campus medical facility with trained staff.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Gallery</span>
+                <h2 class="section-title">Life at <span class="highlight">Hill Point</span></h2>
+                <p class="section-subtitle">Glimpses of our vibrant school community</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item tilt-card">
+                    <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600" alt="Modern Classrooms">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Modern Classrooms</p>
+                    </div>
+                </div>
+                <div class="gallery-item tilt-card">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600" alt="Happy Students">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Happy Students</p>
+                    </div>
+                </div>
+                <div class="gallery-item tilt-card">
+                    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=600" alt="School Library">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>School Library</p>
+                    </div>
+                </div>
+                <div class="gallery-item tilt-card">
+                    <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=600" alt="Science Laboratory">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Science Laboratory</p>
+                    </div>
+                </div>
+                <div class="gallery-item tilt-card">
+                    <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600" alt="Sports Activities">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Sports Activities</p>
+                    </div>
+                </div>
+                <div class="gallery-item tilt-card">
+                    <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600" alt="Beautiful Campus">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Beautiful Campus</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="highlight">Us</span></h2>
+                <p>Have questions? We'd love to hear from you.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item tilt-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>Matepani-12, Pokhara<br>Kaski, Gandaki Province<br>Nepal</p>
+                        </div>
+                    </div>
+                    <div class="contact-item tilt-card">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone Numbers</h4>
+                            <p>061-526105 / 061-527938 / 061-530595<br>+977-61-526105 / +977-61-527938 / +977-61-530595</p>
+                        </div>
+                    </div>
+                    <div class="contact-item tilt-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>info@hillpoint.edu.np<br>admission@hillpoint.edu.np</p>
+                        </div>
+                    </div>
+                    <div class="contact-item tilt-card">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <p>Monday - Friday<br>10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3515.5!2d83.98!3d28.22!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sMatepani%2C%20Pokhara!5e0!3m2!1sen!2snp!4v1234567890"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" title="School Location">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <img src="logo.png" alt="Hill Point Logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-graduation-cap\'></i>';">
+                    </div>
+                    <div class="logo-text">
+                        <h3>Hill Point</h3>
+                        <p>Secondary School</p>
+                    </div>
+                </div>
+                <p>Empowering students with knowledge, values, and skills to excel in life.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/HILLPOINT/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/hillpointschool/?hl=en" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@hillpointschool" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.youtube.com/channel/UCitA-devYHJOHO7y7LthfGQ" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#admissions">Admissions</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Academics</h4>
+                <ul>
+                    <li><a href="#">Early Childhood</a></li>
+                    <li><a href="#">Basic Level</a></li>
+                    <li><a href="#">Secondary Level</a></li>
+                    <li><a href="#">Higher Secondary</a></li>
+                    <li><a href="#">Exam Results</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p>&copy; 2026 Hill Point Secondary School Class-10. All Rights Reserved.</p>
+                <p>Created by Kapil Gurung & Dipson Thapa Magar (For Educational Purposes Only).</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
